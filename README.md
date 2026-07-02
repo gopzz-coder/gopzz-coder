@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=[gopzz-coder]&label=Profile%20Views&color=0e76a8&style=flat-square" alt="Visitor Badge" />
+  <img src="https://komarev.com/ghpvc/?username=gopzz-coder&label=Profile%20Views&color=0e76a8&style=flat-square" alt="Visitor Badge" />
   <a href="https://linkedin.com/in/gopika007"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://kaggle.com/gopikababu8939"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 </p>
