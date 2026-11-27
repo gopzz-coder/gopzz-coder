@@ -17,7 +17,7 @@
 I am a passionate Computer Science & Software Engineering student specializing in building intelligent systems, AI applications, and interactive full-stack applications. I bridge the gap between complex backend AI logic and intuitive, pixel-perfect frontend interfaces.
 
 * 🎓 **Focus:** Generative AI, Large Language Models (LLMs), Data Structures & Algorithms ($C++$), and Full-Stack Web Development.
-* 🧠 **Special Training:** National Institute of Advanced Technologies (NIAT) Masterclass Alumni & Hackathon Participant.
+* 🧠 **Special Training:** Nxtwave Institute of Advanced Technologies (NIAT) Masterclass Alumni & Hackathon Participant.
 * 🚀 **Core Goal:** Designing context-aware AI agents and high-fidelity text-to-image prompt optimization pipelines.
 
 ---
