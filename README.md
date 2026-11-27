@@ -57,13 +57,13 @@ I am a passionate Computer Science & Software Engineering student specializing i
 ## 📈 GitHub Ecosystem Insights
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=[YourGitHubUsername]&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YourGitHubUsername]&layout=compact&theme=tokyonight&langs_count=6" alt="Top Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=gopzz-coder&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gopzz-coder&layout=compact&theme=tokyonight&langs_count=6" alt="Top Languages" />
 </p>
 
 ### 🤝 Contribution Architecture
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=[YourGitHubUsername]&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gopzz-coder&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
